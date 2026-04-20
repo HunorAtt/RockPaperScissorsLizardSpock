@@ -1,11 +1,34 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hu">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RockPaperScissorsLizardSpock</title>
+    <title>Rock Paper Scissors Lizard Spock - Game</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="mainpage">
+
+    <h1 id="character-title">Choose!</h1>
     
+    <img src="assets/wheel.png" alt="Rules" class="wheel-image">
+
+    <div class="choices-container">
+        <img src="assets/rock.png" alt="Rock" class="choice-img" onclick="playGame('rock')">
+        <img src="assets/paper.png" alt="Paper" class="choice-img" onclick="playGame('paper')">
+        <img src="assets/scissors.png" alt="Scissors" class="choice-img" onclick="playGame('scissors')">
+        <img src="assets/lizard.png" alt="Lizard" class="choice-img" onclick="playGame('lizard')">
+        <img src="assets/spock.png" alt="Spock" class="choice-img" onclick="playGame('spock')">
+    </div>
+
+    <div id="game-result">Choose something!</div>
+
+    <a href="Index.html">
+        <button class="button-choice" data-text="Back">
+            <span class="actual-text">&nbsp;Back&nbsp;</span>
+            <span aria-hidden="true" class="hover-text">&nbsp;Back&nbsp;</span>
+        </button>
+    </a>
+
+    <script src="gameLogic.js"></script>
 </body>
 </html>
